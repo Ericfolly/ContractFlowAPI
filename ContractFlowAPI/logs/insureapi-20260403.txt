@@ -1,0 +1,20 @@
+2026-04-03 18:51:00.390 +02:00 [INF] Migration de la base de données réussie
+2026-04-03 18:51:00.450 +02:00 [INF] Démarrage de l'application InsureAPI
+2026-04-03 18:52:57.032 +02:00 [INF] Migration de la base de données réussie
+2026-04-03 18:52:57.141 +02:00 [INF] Démarrage de l'application InsureAPI
+2026-04-03 19:13:17.103 +02:00 [INF] Migration de la base de données réussie
+2026-04-03 19:13:17.210 +02:00 [INF] Démarrage de l'application InsureAPI
+2026-04-03 19:14:07.760 +02:00 [INF] Migration de la base de données réussie
+2026-04-03 19:14:07.804 +02:00 [INF] Démarrage de l'application InsureAPI
+2026-04-03 19:16:43.314 +02:00 [INF] Migration de la base de données réussie
+2026-04-03 19:16:43.358 +02:00 [INF] Démarrage de l'application InsureAPI
+2026-04-03 19:16:59.093 +02:00 [INF] Migration de la base de données réussie
+2026-04-03 19:16:59.146 +02:00 [INF] Démarrage de l'application InsureAPI
+2026-04-03 19:22:49.247 +02:00 [INF] Migration de la base de données réussie
+2026-04-03 19:22:49.302 +02:00 [INF] Démarrage de l'application InsureAPI
+2026-04-03 19:29:06.155 +02:00 [INF] Migration de la base de données réussie
+2026-04-03 19:29:06.217 +02:00 [INF] Démarrage de l'application InsureAPI
+2026-04-03 19:29:25.666 +02:00 [INF] Migration de la base de données réussie
+2026-04-03 19:29:25.719 +02:00 [INF] Démarrage de l'application InsureAPI
+2026-04-03 19:34:18.520 +02:00 [INF] Migration de la base de données réussie
+2026-04-03 19:34:18.553 +02:00 [INF] Démarrage de l'application InsureAPI

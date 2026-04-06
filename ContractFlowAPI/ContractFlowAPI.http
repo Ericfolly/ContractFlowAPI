@@ -1,0 +1,66 @@
+@ContractFlowAPI_HostAddress = http://localhost:5164
+
+### Health check
+GET {{ContractFlowAPI_HostAddress}}/health
+Accept: application/json
+
+###
+
+### Inscription
+POST {{ContractFlowAPI_HostAddress}}/api/auth/register
+Content-Type: application/json
+
+{
+  "email": "client@test.com",
+  "password": "Test123!",
+  "nom": "Dupont",
+  "prenom": "Jean"
+}
+
+###
+
+### Connexion
+POST {{ContractFlowAPI_HostAddress}}/api/auth/login
+Content-Type: application/json
+
+{
+  "email": "client@test.com",
+  "password": "Test123!"
+}
+
+###
+
+### Vérifier token (copier le token reçu ci-dessus)
+GET {{ContractFlowAPI_HostAddress}}/api/auth/verify
+Authorization: Bearer VOTRE_TOKEN
+
+###
+
+### Récupérer tous les clients
+GET {{ContractFlowAPI_HostAddress}}/api/clients
+Accept: application/json
+
+###
+
+### Récupérer un client par ID
+GET {{ContractFlowAPI_HostAddress}}/api/clients/1
+Accept: application/json
+
+###
+
+### Créer un client
+POST {{ContractFlowAPI_HostAddress}}/api/clients
+Content-Type: application/json
+
+{
+  "nom": "Martin",
+  "prenom": "Sophie",
+  "email": "sophie@test.com",
+  "telephone": "0612345678",
+  "dateNaissance": "1990-05-15T00:00:00",
+  "adresse": "10 rue de Paris",
+  "codePostal": "75001",
+  "ville": "Paris"
+}
+
+###

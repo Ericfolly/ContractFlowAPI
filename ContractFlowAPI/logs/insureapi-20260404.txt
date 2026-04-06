@@ -1,0 +1,4 @@
+2026-04-04 01:04:50.550 +02:00 [INF] Migration de la base de données réussie
+2026-04-04 01:04:50.597 +02:00 [INF] Démarrage de l'application InsureAPI
+2026-04-04 01:07:44.189 +02:00 [INF] Migration de la base de données réussie
+2026-04-04 01:07:44.216 +02:00 [INF] Démarrage de l'application InsureAPI
